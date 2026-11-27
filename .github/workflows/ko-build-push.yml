@@ -9,6 +9,7 @@ permissions:
 on:
   push:
     paths:
+      - "apply_battery_idle.py"
       - "ext_module/**"
       - ".github/workflows/ko-build-push.yml"
 
